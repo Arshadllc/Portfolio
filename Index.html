@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammed Arshad - Web Analytics & SEO Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            500: '#2c4b75',
+                            800: '#1a2b4c',
+                            900: '#111d33'
+                        },
+                        ice: {
+                            100: '#eef4fb',
+                            200: '#dce8f5',
+                            300: '#b8cde6'
+                        },
+                        accent: '#6b8cbd'
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #1a2b4c;
+            background-color: #eef4fb;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, h4, h5, h6, .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        /* Wavy SVG Backgrounds matching the presentation style */
+        .bg-wave-top {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320'%3E%3Cpath fill='%23dce8f5' fill-opacity='1' d='M0,192L48,197.3C96,203,192,213,288,192C384,171,480,117,576,106.7C672,96,768,128,864,154.7C960,181,1056,203,1152,192C1248,181,1344,139,1392,117.3L1440,96L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z'%3E%3C/path%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: top;
+            background-size: cover;
+        }
+        .bg-wave-bottom {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320'%3E%3Cpath fill='%231a2b4c' fill-opacity='1' d='M0,256L48,229.3C96,203,192,149,288,154.7C384,160,480,224,576,218.7C672,213,768,139,864,128C960,117,1056,171,1152,197.3C1248,224,1344,224,1392,224L1440,224L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z'%3E%3C/path%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: bottom;
+            background-size: cover;
+        }
+        
+        /* Custom Corner Blobs */
+        .blob-tl { position: absolute; top: -50px; left: -50px; width: 300px; height: 300px; background: #dce8f5; border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; z-index: -1; }
+        .blob-br { position: absolute; bottom: -50px; right: -50px; width: 400px; height: 400px; background: #dce8f5; border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; z-index: -1; }
+        
+        /* Smooth Scroll */
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="relative">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-serif font-bold text-navy-800">Mohammed<span class="text-accent italic font-normal">Arshad</span></a>
+            <div class="hidden md:flex space-x-8 text-sm font-semibold text-navy-800 uppercase tracking-wider">
+                <a href="#about" class="hover:text-accent transition">About</a>
+                <a href="#values" class="hover:text-accent transition">Core Values</a>
+                <a href="#achievements" class="hover:text-accent transition">Achievements</a>
+                <a href="#toolkit" class="hover:text-accent transition">Toolkit</a>
+                <a href="#contact" class="hover:text-accent transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Slide 1: Cover (Matching 119730) -->
+    <section class="min-h-screen flex items-center justify-center relative pt-20 overflow-hidden bg-ice-100">
+        <div class="blob-tl"></div>
+        <div class="blob-br"></div>
+        <div class="text-center px-6 z-10 max-w-4xl mx-auto">
+            <h2 class="text-accent text-xl md:text-2xl italic font-serif mb-2">Portfolio Executive Summary</h2>
+            <h1 class="text-6xl md:text-7xl font-serif text-navy-800 mb-6 leading-tight tracking-tight uppercase">
+                Mohammed <br><span class="font-normal">Arshad Mohiuddin</span>
+            </h1>
+            <p class="text-lg md:text-xl text-navy-500 uppercase tracking-[0.2em] font-medium mb-10">
+                Web Analytics Specialist • Marketing Data Analyst • Technical SEO
+            </p>
+            <a href="#about" class="inline-block bg-navy-800 text-white px-8 py-3 rounded-full font-medium hover:bg-navy-900 transition shadow-lg shadow-navy-800/30">
+                Explore My Portfolio
+            </a>
+        </div>
+    </section>
+
+    <!-- Slide 2: About (Matching 119732 - Introducing ABOUT US) -->
+    <section id="about" class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row gap-16 items-center">
+                <div class="md:w-1/2">
+                    <h3 class="text-accent text-xl font-serif italic mb-1">Introducing</h3>
+                    <h2 class="text-5xl font-serif text-navy-800 uppercase mb-8">Professional <br><span class="font-normal italic">Narrative</span></h2>
+                    <div class="space-y-6 text-navy-800/80 leading-relaxed text-lg">
+                        <p>
+                            I am a data-driven growth professional with over <strong>4 years of experience</strong> bridging the gap between digital marketing and complex data analytics.
+                        </p>
+                        <p>
+                            Unlike traditional marketers, my career began in the technical realm of <strong>AI and Computer Vision (Avistos)</strong> and scaled through <strong>Enterprise Operations (Amazon)</strong>. This unique foundation allows me to approach marketing through the lens of data integrity, technical infrastructure, and ROI-centric strategy.
+                        </p>
+                        <p>
+                            Equipped with a Master’s degree in Digital Marketing from London, I specialize in translating raw web data into actionable business intelligence to lower Customer Acquisition Costs (CAC) and drive sustainable revenue growth.
+                        </p>
+                    </div>
+                </div>
+                <div class="md:w-1/2 relative">
+                    <div class="absolute inset-0 bg-accent translate-x-4 translate-y-4 rounded-xl -z-10"></div>
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Team meeting analytics" class="rounded-xl shadow-xl w-full h-auto object-cover border-4 border-white">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 3: Core Values (Matching 119736 - OUR SERVIESES) -->
+    <section id="values" class="py-24 bg-ice-100 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="mb-16 md:w-1/2">
+                <h3 class="text-accent text-xl font-serif italic mb-1">Our</h3>
+                <h2 class="text-5xl font-serif text-navy-800 uppercase">Core Value <br><span class="font-normal italic">Pillars</span></h2>
+            </div>
+            
+            <div class="flex flex-col md:flex-row gap-12">
+                <!-- Left: List -->
+                <div class="md:w-1/2 space-y-10">
+                    <div class="flex gap-4">
+                        <div class="text-accent mt-1"><i class="fas fa-layer-group text-2xl"></i></div>
+                        <div>
+                            <h4 class="text-xl font-bold text-navy-800 mb-2">The Hybrid Advantage</h4>
+                            <p class="text-navy-800/70">A rare profile that combines a deep understanding of AI/Machine Learning lifecycles with modern performance marketing and SEO.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="text-accent mt-1"><i class="fas fa-filter text-2xl"></i></div>
+                        <div>
+                            <h4 class="text-xl font-bold text-navy-800 mb-2">Full-Funnel Analytics</h4>
+                            <p class="text-navy-800/70">Expert in GA4 and GTM, focusing on "Real Data" (conversions, revenue attribution, and cohort analysis) rather than vanity metrics.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="text-accent mt-1"><i class="fas fa-search-dollar text-2xl"></i></div>
+                        <div>
+                            <h4 class="text-xl font-bold text-navy-800 mb-2">Technical SEO Expertise</h4>
+                            <p class="text-navy-800/70">Specialized in "backend" SEO, including technical audits, site architecture, and crawl budget optimization for global scalability.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="text-accent mt-1"><i class="fas fa-chart-line text-2xl"></i></div>
+                        <div>
+                            <h4 class="text-xl font-bold text-navy-800 mb-2">Operational Excellence</h4>
+                            <p class="text-navy-800/70">Proven experience in global MNC environments (Amazon, Genpact) ensuring high-level process efficiency and stakeholder reporting.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Right: Images -->
+                <div class="md:w-1/2 grid grid-rows-2 gap-6">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Data Analytics" class="w-full h-48 object-cover rounded-xl shadow-md border-2 border-white">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Code Strategy" class="w-full h-48 object-cover rounded-xl shadow-md border-2 border-white">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 4: Achievements (Matching 119742 & 119744 - Strategy Overview & Branding Success) -->
+    <section id="achievements" class="py-24 bg-navy-800 text-white relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h3 class="text-ice-300 text-xl font-serif italic mb-1">Proven Results</h3>
+                <h2 class="text-5xl font-serif uppercase tracking-wide">Quantitative <span class="font-normal italic">Achievements</span></h2>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-16">
+                <!-- Stat 1 -->
+                <div class="bg-navy-900/50 p-8 rounded-2xl border border-navy-500/30 hover:border-ice-300 transition text-center">
+                    <div class="text-5xl font-black text-ice-200 mb-4">4x</div>
+                    <h4 class="text-lg font-bold uppercase tracking-wider text-accent mb-3">ROAS Optimization</h4>
+                    <p class="text-sm text-ice-100/70">Delivered a consistent 4x ROAS for global B2B tech campaigns by refining audience targeting and aggressive budget optimization.</p>
+                </div>
+                <!-- Stat 2 -->
+                <div class="bg-navy-900/50 p-8 rounded-2xl border border-navy-500/30 hover:border-ice-300 transition text-center">
+                    <div class="text-5xl font-black text-ice-200 mb-4">+15%</div>
+                    <h4 class="text-lg font-bold uppercase tracking-wider text-accent mb-3">Conversion Rate Lift</h4>
+                    <p class="text-sm text-ice-100/70">Spearheaded A/B testing initiatives that resulted in a 15% lift in conversion rates for Web 3.0 products.</p>
+                </div>
+                <!-- Stat 3 -->
+                <div class="bg-navy-900/50 p-8 rounded-2xl border border-navy-500/30 hover:border-ice-300 transition text-center">
+                    <div class="text-5xl font-black text-ice-200 mb-4">+20%</div>
+                    <h4 class="text-lg font-bold uppercase tracking-wider text-accent mb-3">Organic Global Traffic</h4>
+                    <p class="text-sm text-ice-100/70">Increased traffic through the resolution of technical indexing issues and strategic content clustering.</p>
+                </div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white/5 p-6 rounded-xl flex items-center gap-6">
+                    <div class="bg-accent/20 p-4 rounded-full text-ice-200"><i class="fas fa-user-check text-2xl"></i></div>
+                    <div>
+                        <h4 class="font-bold text-lg mb-1">Lead Quality Improved by 15%</h4>
+                        <p class="text-sm text-ice-100/70">By aligning marketing activities with sales-defined metrics.</p>
+                    </div>
+                </div>
+                <div class="bg-white/5 p-6 rounded-xl flex items-center gap-6">
+                    <div class="bg-accent/20 p-4 rounded-full text-ice-200"><i class="fas fa-stopwatch text-2xl"></i></div>
+                    <div>
+                        <h4 class="font-bold text-lg mb-1">Operational Efficiency +10%</h4>
+                        <p class="text-sm text-ice-100/70">Improved delivery timelines at Genpact through data-driven workflow streamlining.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 5: Toolkit (Matching 119740 - What to EXPECT / Hub Design) -->
+    <section id="toolkit" class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h3 class="text-accent text-xl font-serif italic mb-1">My Tech Stack</h3>
+                <h2 class="text-5xl font-serif text-navy-800 uppercase tracking-wide">Technical <span class="font-normal italic">Toolkit</span></h2>
+            </div>
+            
+            <div class="relative max-w-4xl mx-auto">
+                <!-- Center Node (Hidden on mobile for layout ease, visible on md+) -->
+                <div class="hidden md:flex absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-32 h-32 bg-navy-800 rounded-full border-8 border-ice-100 items-center justify-center z-20 shadow-xl">
+                    <i class="fas fa-laptop-code text-4xl text-white"></i>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-12 md:gap-24 relative z-10">
+                    <!-- Analytics -->
+                    <div class="bg-ice-100 p-8 rounded-2xl text-center md:text-right border border-ice-200 shadow-sm relative group hover:-translate-y-1 transition duration-300">
+                        <div class="text-accent mb-4"><i class="fas fa-chart-pie text-3xl"></i></div>
+                        <h4 class="text-xl font-bold text-navy-800 mb-3 uppercase tracking-wide">Analytics</h4>
+                        <p class="text-navy-800/70 font-medium">Google Analytics 4 (GA4)<br>Google Tag Manager (GTM)<br>Mixpanel<br>Looker Studio & Tableau</p>
+                    </div>
+                    
+                    <!-- SEO & Growth -->
+                    <div class="bg-ice-100 p-8 rounded-2xl text-center md:text-left border border-ice-200 shadow-sm relative group hover:-translate-y-1 transition duration-300">
+                        <div class="text-accent mb-4"><i class="fas fa-rocket text-3xl"></i></div>
+                        <h4 class="text-xl font-bold text-navy-800 mb-3 uppercase tracking-wide">SEO & Growth</h4>
+                        <p class="text-navy-800/70 font-medium">SEMrush & Ahrefs<br>Screaming Frog<br>Technical Auditing<br>HubSpot (CRM)</p>
+                    </div>
+                    
+                    <!-- Paid Media -->
+                    <div class="bg-ice-100 p-8 rounded-2xl text-center md:text-right border border-ice-200 shadow-sm relative group hover:-translate-y-1 transition duration-300">
+                        <div class="text-accent mb-4"><i class="fas fa-ad text-3xl"></i></div>
+                        <h4 class="text-xl font-bold text-navy-800 mb-3 uppercase tracking-wide">Paid Media</h4>
+                        <p class="text-navy-800/70 font-medium">Google Ads (Search/Display)<br>Meta Ads Manager<br>LinkedIn Campaign Manager<br>Budget Optimization</p>
+                    </div>
+                    
+                    <!-- Data & Code -->
+                    <div class="bg-ice-100 p-8 rounded-2xl text-center md:text-left border border-ice-200 shadow-sm relative group hover:-translate-y-1 transition duration-300">
+                        <div class="text-accent mb-4"><i class="fas fa-code text-3xl"></i></div>
+                        <h4 class="text-xl font-bold text-navy-800 mb-3 uppercase tracking-wide">Data & Code</h4>
+                        <p class="text-navy-800/70 font-medium">Python (Basic)<br>JavaScript (Data Layers)<br>Browser DevTools Debugging<br>Computer Vision Data</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 6: Education & The Ideal Role (Matching 119748 / 119734) -->
+    <section class="py-24 bg-ice-100 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12">
+                
+                <!-- Education & Credentials -->
+                <div class="bg-white p-10 rounded-2xl shadow-sm border-l-8 border-navy-800">
+                    <h2 class="text-3xl font-serif text-navy-800 uppercase mb-6">Education & <br><span class="font-normal italic">Credentials</span></h2>
+                    <ul class="space-y-6">
+                        <li class="flex items-start gap-4">
+                            <i class="fas fa-graduation-cap text-accent mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-navy-800">MSc in Digital Marketing</h4>
+                                <p class="text-sm text-navy-500">University of Roehampton, London (2023)</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <i class="fas fa-university text-accent mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-navy-800">Bachelor of Commerce (B.Com)</h4>
+                                <p class="text-sm text-navy-500">Osmania University, Hyderabad (2020)</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <i class="fas fa-certificate text-accent mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-navy-800">Key Certifications</h4>
+                                <p class="text-sm text-navy-500">GA4, Google Ads Search, HubSpot Inbound, Hootsuite Social Media</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- The Ideal Role -->
+                <div class="bg-navy-800 text-white p-10 rounded-2xl shadow-xl relative overflow-hidden">
+                    <div class="absolute top-0 right-0 p-8 opacity-10"><i class="fas fa-bullseye text-9xl"></i></div>
+                    <h2 class="text-3xl font-serif uppercase mb-6 relative z-10">The "Ideal Role" <br><span class="font-normal italic text-accent">Fit</span></h2>
+                    <p class="text-ice-100/80 mb-6 relative z-10">I am best suited for high-impact, analytical roles where precision and strategy are valued over high-volume sales.</p>
+                    
+                    <div class="space-y-4 relative z-10">
+                        <div class="bg-white/10 p-4 rounded-lg">
+                            <h4 class="font-bold text-accent">Marketing Data Analyst</h4>
+                            <p class="text-sm text-ice-100/70">Specializing in funnel visualization and ROI reporting.</p>
+                        </div>
+                        <div class="bg-white/10 p-4 rounded-lg">
+                            <h4 class="font-bold text-accent">Web Analyst</h4>
+                            <p class="text-sm text-ice-100/70">Managing GTM/GA4 infrastructure for eCommerce or SaaS.</p>
+                        </div>
+                        <div class="bg-white/10 p-4 rounded-lg">
+                            <h4 class="font-bold text-accent">Technical SEO Specialist & Growth</h4>
+                            <p class="text-sm text-ice-100/70">Managing organic growth and the intersection of product, data, and marketing.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 7: Contact (Matching 119750 - Thanks for WATCHING) -->
+    <section id="contact" class="pt-32 pb-16 bg-wave-bottom bg-white relative">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h3 class="text-accent text-2xl font-serif italic mb-2">Thanks for</h3>
+            <h2 class="text-6xl md:text-7xl font-serif text-navy-800 uppercase tracking-widest mb-12">Visiting</h2>
+            
+            <h4 class="text-2xl font-bold text-navy-800 mb-8">Connect with me</h4>
+            
+            <div class="flex flex-col md:flex-row justify-center items-center gap-6 mb-24">
+                <a href="mailto:mrarshad.dm@gmail.com" class="flex items-center gap-3 bg-ice-100 px-6 py-4 rounded-xl text-navy-800 font-semibold hover:bg-ice-200 transition">
+                    <i class="fas fa-envelope text-accent text-xl"></i> mrarshad.dm@gmail.com
+                </a>
+                <div class="flex items-center gap-3 bg-ice-100 px-6 py-4 rounded-xl text-navy-800 font-semibold">
+                    <i class="fas fa-phone-alt text-accent text-xl"></i> +91 8096251621
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center mt-32 text-ice-300/50 text-sm">
+            <p>© 2026 Mohammed Arshad Mohiuddin. All rights reserved.</p>
+        </div>
+    </section>
+
+</body>
+</html>
